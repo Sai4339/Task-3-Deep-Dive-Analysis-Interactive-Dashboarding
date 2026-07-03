@@ -1,0 +1,166 @@
+# Deep Dive Report – Customer Segmentation Analysis
+
+## Objective
+
+The objective of this analysis is to identify customer purchasing patterns by analyzing sales transactions across different customer segments. This helps understand which groups contribute the most to revenue and provides insights for improving business strategies and customer engagement.
+
+---
+
+# Business Problem
+
+The company wants to understand its customer base in order to:
+
+* Identify the most valuable customer segments.
+* Analyze purchasing behavior across different age groups, genders, cities, and product categories.
+* Discover opportunities to improve sales and customer satisfaction.
+
+---
+
+# Deep Dive Analysis: Customer Segmentation
+
+Customer segmentation was performed using business rules based on demographic attributes and purchasing behavior.
+
+The analysis focused on the following dimensions:
+
+* Age Group
+* Gender
+* City
+* Product Category
+* Product
+* Revenue Contribution
+
+---
+
+# Core KPIs
+
+| KPI                 | Formula                      | Value            |
+| ------------------- | ---------------------------- | ---------------- |
+| Total Revenue       | Sum(Total_Sales)             | ₹139.40 Million  |
+| Total Orders        | Count(Order_ID)              | 1000             |
+| Average Order Value | Total Revenue / Total Orders | ₹139.40 Thousand |
+
+---
+
+# Key Findings
+
+## 1. Revenue by Category
+
+* Electronics generated the highest revenue among all categories.
+* Education was the second highest contributor.
+* Fashion generated the lowest overall revenue.
+
+### Category Revenue
+
+| Category    |        Revenue |
+| ----------- | -------------: |
+| Electronics | ₹50.78 Million |
+| Education   | ₹25.03 Million |
+| Grocery     | ₹22.23 Million |
+| Furniture   | ₹21.52 Million |
+| Fashion     | ₹19.84 Million |
+
+---
+
+## 2. Revenue by Product
+
+The highest revenue-generating products were:
+
+* Laptop
+* Mobile
+* Book
+
+Electronics products together accounted for the largest share of total sales.
+
+---
+
+## 3. Revenue by City
+
+Patna generated the highest revenue among all cities.
+
+Top contributing cities:
+
+1. Patna
+2. Kolkata
+3. Bengaluru
+4. Mumbai
+5. Hyderabad
+
+This indicates stronger customer demand in these locations.
+
+---
+
+## 4. Revenue by Gender
+
+* Male customers contributed slightly more revenue than female customers.
+* The revenue distribution between genders remained relatively balanced.
+
+---
+
+## 5. Revenue by Age Group
+
+Adult customers generated the highest revenue.
+
+Revenue contribution followed the order:
+
+* Adult
+* Senior
+* Young
+
+This indicates that adults represent the primary customer segment for the business.
+
+---
+
+## 6. Monthly Sales Trend
+
+Monthly sales varied throughout the year.
+
+Higher sales were observed during:
+
+* March
+* June
+* November
+* December
+
+These periods may correspond to seasonal demand and promotional activities.
+
+---
+
+# Interactive Dashboard
+
+An interactive Power BI dashboard was developed containing:
+
+* Total Revenue KPI
+* Total Orders KPI
+* Average Order Value KPI
+* Revenue by Category
+* Revenue by City
+* Revenue by Gender
+* Revenue by Age Group
+* Monthly Revenue Trend
+
+Interactive slicers were added for:
+
+* City
+* Category
+* Gender
+* Age Group
+
+These filters allow users to explore the data dynamically and compare different customer segments.
+
+---
+
+# Business Recommendations
+
+Based on the analysis, the following recommendations are suggested:
+
+* Increase inventory and promotional efforts for Electronics, as it is the highest revenue-generating category.
+* Focus marketing campaigns on high-performing cities such as Patna, Kolkata, and Bengaluru.
+* Develop targeted marketing strategies for Adult customers, who contribute the largest share of revenue.
+* Introduce promotional offers during lower-performing months to improve seasonal sales.
+* Continue monitoring customer segments using interactive dashboards to support data-driven decision-making.
+
+---
+
+# Conclusion
+
+The deep-dive customer segmentation analysis provided valuable insights into customer purchasing behavior and revenue distribution. The Power BI dashboard enables stakeholders to monitor key business metrics interactively and supports informed decision-making. These insights can help improve marketing strategies, optimize inventory planning, and enhance overall business performance.
